@@ -1,0 +1,36 @@
+label{
+        background-color: blanchedalmond;
+        font-size: 20px;
+        
+    }
+
+    h1{
+        font-size: 50px;
+        color:rgb(202, 98, 98);
+        cursor: auto;
+
+    }
+
+    body{
+        background-color: antiquewhite;
+        font-family:Georgia, 'Times New Roman', Times, serif
+    }
+
+    button{
+        border-radius: 1rem;
+        background-color: rgb(255, 209, 153);
+        font-size: 1rem;
+    }
+    input{
+        background-color: bisque;
+    }
+    textarea{
+        background-color: bisque;
+    }
+    ul{
+        list-style-type: georgian;      
+    }
+
+    a{
+        color: hotpink;
+    }
